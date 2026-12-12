@@ -316,7 +316,7 @@
 
 <p align="center">
   <img
-    src="./profile/streak.svg"
+    src="https://streak-stats.demolab.com/?user=KavyaPatel21190607&theme=tokyonight&hide_border=true&border_radius=12&background=020617&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8"
     width="75%"
     alt="GitHub Contribution Streak"
   />
