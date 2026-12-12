@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=1800&pause=650&color=38BDF8&center=true&vCenter=true&width=900&height=70&lines=Full+Stack+Developer;Expert+MERN+Stack+Developer;Android+%26+iOS+Developer;DevOps;AI%2FML;Cybersecurity+Learner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=24&duration=1800&pause=650&color=38BDF8&center=true&vCenter=true&width=900&height=70&lines=Full+Stack+Developer;Expert+MERN+Stack+Developer;Android+Developer;DevOps;AI%2FML;Cybersecurity+Learner" />
 </p>
 
 <p align="center">
