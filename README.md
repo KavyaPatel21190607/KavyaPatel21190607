@@ -301,14 +301,16 @@
 # 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KavyaPatel21190607&theme=tokyonight" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=KavyaPatel21190607&show_icons=true&theme=tokyonight&bg_color=020617&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" height="180"/>
   &nbsp;&nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KavyaPatel21190607&theme=tokyonight" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KavyaPatel21190607&layout=compact&langs_count=8&theme=tokyonight&bg_color=020617&hide_border=true&border_radius=12" height="180"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KavyaPatel21190607&theme=tokyonight" width="96%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KavyaPatel21190607&bg_color=020617&color=38bdf8&line=2563eb&point_color=ffffff&area=true&area_color=1d4ed8&hide_border=true&custom_title=Contribution%20Activity" width="96%"/>
 </p>
+
+---
 
 ---
 
