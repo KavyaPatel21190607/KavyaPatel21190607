@@ -324,11 +324,13 @@
 
 ---
 
+
 # 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=KavyaPatel21190607&bg_color=020617&color=38bdf8&line=2563eb&point=ffffff&area=true&area_color=1d4ed8&hide_border=true&radius=12&custom_title=Contribution%20Activity" width="96%"/>
 </p>
+
 
 ---
 
