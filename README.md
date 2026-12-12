@@ -59,7 +59,7 @@
   &nbsp; • &nbsp;
   <b>Expert MERN Stack Developer</b>
   &nbsp; • &nbsp;
-  <b>Android & iOS Developer</b>
+  <b>Android Developer</b>
 </p>
 
 <p align="center">
