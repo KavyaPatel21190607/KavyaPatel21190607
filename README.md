@@ -37,7 +37,7 @@
 <h2 align="left">👨‍💻 whoami</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=700&color=38BDF8&center=true&vCenter=true&width=800&height=55&lines=Kavya+Patel;Full+Stack+Developer;Expert+MERN+Stack+Developer;Android+%26+iOS+Developer;DevOps;AI+%2F+ML;Currently+Learning+Cybersecurity" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=700&color=38BDF8&center=true&vCenter=true&width=800&height=55&lines=Kavya+Patel;Full+Stack+Developer;Expert+MERN+Stack+Developer;Android+Developer;DevOps;AI+%2F+ML;Currently+Learning+Cybersecurity" />
 </p>
 
 <p align="center">
