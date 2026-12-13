@@ -132,8 +132,6 @@
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" height="65" alt="Android"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=swift,flutter&theme=dark" />
-  
-  
 </p>
 
 <p align="center">
@@ -300,6 +298,11 @@
 
 # 📊 GitHub Analytics
 
+<!-- Self-hosted card: GitHub Action har 6 ghante mein regenerate karta hai (private contributions bhi count) -->
+<p align="center">
+  <img src="./profile/github-metrics.svg" width="96%" alt="GitHub Metrics (auto-updated)"/>
+</p>
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=KavyaPatel21190607&show_icons=true&theme=tokyonight&bg_color=020617&hide_border=true&border_radius=12&include_all_commits=true&count_private=true" height="180"/>
   &nbsp;&nbsp;
@@ -309,8 +312,6 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=KavyaPatel21190607&bg_color=020617&color=38bdf8&line=2563eb&point_color=ffffff&area=true&area_color=1d4ed8&hide_border=true&custom_title=Contribution%20Activity" width="96%"/>
 </p>
-
----
 
 ---
 
@@ -326,16 +327,11 @@
 
 ---
 
-
-
-
 # 📈 Contribution Activity
 
 <p align="center">
   <img src="https://gitshine.com/graph?username=KavyaPatel21190607&bg_color=020617&color=38bdf8&line=2563eb&point=ffffff&area=true&area_color=1d4ed8&hide_border=true&radius=12&custom_title=Contribution%20Activity" width="96%"/>
 </p>
-
-
 
 ---
 
