@@ -199,9 +199,7 @@
 # 💻 Languages I Know
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,swift&theme=dark" />
-  &nbsp;&nbsp;
-  <img src="https://api.iconify.design/devicon/java.svg?color=%23FFFFFF" width="65" height="65" alt="Java"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,swift,java,dart&theme=dark" />
 </p>
 
 <p align="center">
@@ -216,6 +214,8 @@
   <b>Swift</b>
   &nbsp; • &nbsp;
   <b>Java</b>
+  &nbsp; • &nbsp;
+  <b>Dart</b>
 </p>
 
 ---
