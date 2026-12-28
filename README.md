@@ -218,9 +218,9 @@
   <b>Dart</b>
 </p>
 
----
-
 # 🐍 Python Ecosystem
+
+<h3 align="center">📊 Data & Machine Learning</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="36"/>
@@ -230,7 +230,11 @@
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="36"/>
   &nbsp;
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" height="36"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" height="36"/>
 </p>
+
+<h3 align="center">🧠 Deep Learning & Computer Vision</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" height="36"/>
@@ -240,24 +244,26 @@
   <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" height="36"/>
   &nbsp;
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" height="36"/>
+</p>
+
+<h3 align="center">⚡ Backend, APIs & Testing</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" height="36"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" height="36"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" height="36"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" height="36"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge&logo=python&logoColor=white" height="36"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" height="36"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" height="36"/>
 </p>
 
 <p align="center">
-  <b>NumPy</b> &nbsp;•&nbsp;
-  <b>Pandas</b> &nbsp;•&nbsp;
-  <b>Scikit-learn</b> &nbsp;•&nbsp;
-  <b>SciPy</b> &nbsp;•&nbsp;
-  <b>TensorFlow</b> &nbsp;•&nbsp;
-  <b>PyTorch</b> &nbsp;•&nbsp;
-  <b>Keras</b> &nbsp;•&nbsp;
-  <b>OpenCV</b> &nbsp;•&nbsp;
-  <b>Matplotlib</b>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1600&pause=450&color=FBBF24&center=true&vCenter=true&width=850&height=35&lines=NumPy+%7C+Pandas+%7C+Scikit-learn+%7C+SciPy+%7C+TensorFlow+%7C+Keras+%7C+OpenCV+%7C+Matplotlib" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2000&pause=600&color=FBBF24&center=true&vCenter=true&width=850&height=35&lines=NumPy+%7C+Pandas+%7C+Scikit-learn+%7C+SciPy+%7C+Matplotlib;TensorFlow+%7C+PyTorch+%7C+Keras+%7C+OpenCV;FastAPI+%7C+Django+%7C+Flask+%7C+Uvicorn+%7C+SQLAlchemy+%7C+Pytest" />
 </p>
 
 ---
